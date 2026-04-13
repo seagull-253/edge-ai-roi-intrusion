@@ -1,0 +1,21 @@
+# Virtual env
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Outputs
+snapshots/
+events/
+runs/
+
+# Models / artifacts
+*.pt
+Ultralytics/
+
+# Editor/OS
+.vscode/
+Thumbs.db
+.DS_Store
